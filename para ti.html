@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Corazón que se carga - Sorpresa romántica</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+<h1>Haz latir el corazón ❤️</h1>
+
+
+<div class="heart-wrap" id="heartWrap" title="Haz clic aquí">
+<!-- SVG split heart: left and right halves are separate so we can "unir" progresivamente -->
+<svg viewBox="0 0 200 180" class="heart-svg" xmlns="http://www.w3.org/2000/svg">
+<!-- left half outline -->
+<path id="leftOutline" class="outline" d="M100 160 L30 85 A45 45 0 0 1 100 40" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- right half outline -->
+<path id="rightOutline" class="outline" d="M100 160 L170 85 A45 45 0 0 0 100 40" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+
+<!-- filled shape that grows with progress -->
+<path id="fillPath" class="fill" d="M100 160 L30 85 A45 45 0 0 1 100 40 A45 45 0 0 0 170 85 Z" />
+</svg>
+
+
+<div class="click-hint">Clic para unir</div>
+<div class="progress-badge" id="progressBadge">0%</div>
+</div>
+
+
+<p class="instructions">Cada clic añade amor. Cuando el corazón quede completo, se revela una carta y suena una canción mágica.</p>
+
+
+<!-- Modal carta -->
+<div id="cardModal" class="modal" aria-hidden="true">
+<div class="modal-content">
+<button id="closeBtn" class="close">✕</button>
+<h2>Para ti, con todo mi amor 💌</h2>
+<p id="cardText">Eres la razón de mi sonrisa. Gracias por ser tú.</p>
+<button id="replaySong" class="btn">Reproducir canción</button>
+</div>
+</div>
+
+
+<footer class="footer">Tip: puedes hacer clic o presionar espacio.</footer>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
